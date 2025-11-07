@@ -1,9 +1,8 @@
-const dotenv = require('dotenv');
+import http from "http";
+import dotenv from "dotenv";
+// import { exit } from "process";
+
 dotenv.config();
-
-const http = require('node:http');
-
-// const { exit } = require('node:process');
 
 // Env
 // console.log(process.env.NODE_ENV);

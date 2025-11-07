@@ -4,7 +4,14 @@
     * node -v (引擎)
     * node --help
     * node
+    * mkdir src && cd src
     * node hello.js 
+        * export.js 
+            * export (module.exports)
+        * node hello.js 
+            * import (require)
+        * node server.js 
+            * 內建模組 (http)
 2. npm
     * npm -v (工具，套件管理工具)
     * npm --help
@@ -13,13 +20,15 @@
         * script
             * npm run hello
         * type (CommonJS & ES Module)
-            * export.js export (module.exports)
-            * color.js import (require)
-                * npm run color
-            * index.js 內建模組 (http)
-                * npm run start
+            * 改用 ES Module { "type": "module" }
+                * mv export.js export.cjs
+                * mv hello.js hello.cjs
+                * mv server.js server.cjs
+                * server.cjs 改用 module -> index.js
     * npm install chalk
-        * use chalk (注意，新版為 ES Module)
+        * color.js (新版為 ES Module)
+            * npm run color
+        * color.cjs
     * npm install figlet ora
         * npm uninstall figlet ora
         * npm install --save-dev figlet ora

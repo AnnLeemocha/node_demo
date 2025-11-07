@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "node.js demo",
   "main": "src/index.js",
+  "type": "module",
   "scripts": {
     "hello": "node src/hello.js",
     "color": "node src/color.js",
@@ -16,7 +17,6 @@
   "license": "ISC",
   "dependencies": {
     "chalk": "^5.6.2",
-    "chalk-cjs": "^5.2.0",
     "dotenv": "^17.2.3"
   }
 }
